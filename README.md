@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi there, I'm Dhanshri! 👋
 
-<!--
-**dhanshriawari7-Eng/dhanshriawari7-Eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Passionate about learning new technologies and building projects.
+
+🚀 Currently Learning
+
+- C and C++
+- Python
+- Web Development
+- Git & GitHub
+
+🎯 My Goals
+
+- Improve my programming skills.
+- Learn Data Structures and Algorithms.
+- Build real-world projects.
+- Explore Artificial Intelligence and Machine Learning.
+
+✨ About Me
+
+I believe in continuous learning, consistency and improving myself every day.
+
+Thanks for visiting my profile! 😊
