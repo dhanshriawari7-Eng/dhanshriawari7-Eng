@@ -10,7 +10,7 @@ Hi there, I'm Dhanshri! 👋
 
 - C and C++
 - Python
-- Web Development
+- Data Science
 - Git & GitHub
 
 🎯 My Goals
